@@ -1,0 +1,280 @@
+{
+  "part_a_multipathogen": {
+    "cv_stats": {
+      "RS_50": {
+        "name": "R. solani (RS_50)",
+        "n": 287,
+        "n_active_ge50": 92,
+        "spearman_rho": 0.5523990152578703,
+        "spearman_p": 2.5029612163917157e-24,
+        "pearson_r": 0.5916839674070429,
+        "mae": 16.48991679110393,
+        "auroc_ge50": 0.8114827201783724
+      },
+      "BC_50": {
+        "name": "B. cinerea (BC_50)",
+        "n": 287,
+        "n_active_ge50": 90,
+        "spearman_rho": 0.4057414064102776,
+        "spearman_p": 8.444012545038956e-13,
+        "pearson_r": 0.4308040251488709,
+        "mae": 17.354644704753575,
+        "auroc_ge50": 0.6721658206429779
+      },
+      "FG_50": {
+        "name": "F. graminearum (FG_50)",
+        "n": 287,
+        "n_active_ge50": 70,
+        "spearman_rho": 0.45434607938110994,
+        "spearman_p": 5.034811270056915e-16,
+        "pearson_r": 0.46183840616445637,
+        "mae": 14.22664873953401,
+        "auroc_ge50": 0.8157998683344305
+      }
+    },
+    "top_hits_broad_spectrum": [
+      {
+        "id": "YZKC22",
+        "smiles": "Cc1nnsc1-c1nnc2nc(C(Cl)(Cl)Cl)sn12",
+        "pred_RS_50": 90.7140870412862,
+        "sd_RS_50": 1.1992931920457308,
+        "pred_BC_50": 76.8864640155468,
+        "sd_BC_50": 6.589346744505917,
+        "pred_FG_50": 73.30849156399726,
+        "sd_FG_50": 11.631834303164363,
+        "broad_spectrum_mean": 80.30301420694343
+      },
+      {
+        "id": "CS-1",
+        "smiles": "N#Cc1cc(-c2csc(-c3nnc(Cl)o3)n2)c(Br)cc1Br",
+        "pred_RS_50": 42.2256630494821,
+        "sd_RS_50": 6.621671030493022,
+        "pred_BC_50": 36.29446524332168,
+        "sd_BC_50": 4.768881949414873,
+        "pred_FG_50": 23.020770385450117,
+        "sd_FG_50": 2.468474068330221,
+        "broad_spectrum_mean": 33.84696622608463
+      },
+      {
+        "id": "CS-2",
+        "smiles": "N#Cc1ccc(Br)c(-c2csc(-c3nnc(Cl)o3)n2)c1",
+        "pred_RS_50": 45.18544003065669,
+        "sd_RS_50": 7.429340112998584,
+        "pred_BC_50": 37.77189908382463,
+        "sd_BC_50": 5.379191626564148,
+        "pred_FG_50": 25.925912891849613,
+        "sd_FG_50": 3.7809708487784763,
+        "broad_spectrum_mean": 36.29441733544365
+      },
+      {
+        "id": "CS-3",
+        "smiles": "Cc1ccc(Cl)cc1-c1csc(-c2nnc(C(Cl)(Cl)C#N)o2)n1",
+        "pred_RS_50": 53.995665425978395,
+        "sd_RS_50": 5.115605639621935,
+        "pred_BC_50": 43.428348422278106,
+        "sd_BC_50": 3.673562231632195,
+        "pred_FG_50": 32.665651352310675,
+        "sd_FG_50": 3.682539171762421,
+        "broad_spectrum_mean": 43.36322173352239
+      },
+      {
+        "id": "CS-4",
+        "smiles": "Cc1cc(-c2csc(-c3nnc(Cl)o3)n2)cc(C#N)c1Cl",
+        "pred_RS_50": 28.542718264642627,
+        "sd_RS_50": 3.117355535465035,
+        "pred_BC_50": 31.860175473718858,
+        "sd_BC_50": 1.7753186911401666,
+        "pred_FG_50": 23.38006058057326,
+        "sd_FG_50": 2.857867554140471,
+        "broad_spectrum_mean": 27.927651439644915
+      },
+      {
+        "id": "CS-5",
+        "smiles": "Cc1ccc(C#N)cc1-c1csc(-c2nnc(Cl)o2)n1",
+        "pred_RS_50": 44.76506825684045,
+        "sd_RS_50": 9.240349311733702,
+        "pred_BC_50": 40.544185894988615,
+        "sd_BC_50": 4.789479567284997,
+        "pred_FG_50": 26.917636305008806,
+        "sd_FG_50": 2.4289391738337596,
+        "broad_spectrum_mean": 37.408963485612624
+      },
+      {
+        "id": "CS-6",
+        "smiles": "Cc1ccc(C#N)cc1-c1csc(-c2nnc(C(Cl)(Cl)Cl)o2)n1",
+        "pred_RS_50": 72.56496041980304,
+        "sd_RS_50": 5.084907183903381,
+        "pred_BC_50": 65.42942122394012,
+        "sd_BC_50": 9.623756888540916,
+        "pred_FG_50": 33.83640658872786,
+        "sd_FG_50": 7.452198321747779,
+        "broad_spectrum_mean": 57.276929410823676
+      }
+    ],
+    "method_summary": {
+      "Random-Evo": {
+        "RS_50_mean": 39.84626506292466,
+        "BC_50_mean": 44.008733291867614,
+        "FG_50_mean": 32.66451365869929,
+        "broad_mean": 38.839837337830524
+      },
+      "Graph-GA": {
+        "RS_50_mean": 43.46400277228928,
+        "BC_50_mean": 43.26194322222889,
+        "FG_50_mean": 36.11604643611718,
+        "broad_mean": 40.94733081021179
+      },
+      "RL-Policy": {
+        "RS_50_mean": 45.90985800477622,
+        "BC_50_mean": 48.738968460728685,
+        "FG_50_mean": 38.45523899666315,
+        "broad_mean": 44.36802182072269
+      },
+      "Raw-NSGA2": {
+        "RS_50_mean": 45.55939994165829,
+        "BC_50_mean": 44.78569446086117,
+        "FG_50_mean": 32.85228419264697,
+        "broad_mean": 41.06579286505548
+      },
+      "MolSculptor-Base": {
+        "RS_50_mean": 36.63613217840865,
+        "BC_50_mean": 43.29790468798895,
+        "FG_50_mean": 29.117580850538577,
+        "broad_mean": 36.350539238978726
+      },
+      "EVOSYNTH-Base": {
+        "RS_50_mean": 36.57436799824615,
+        "BC_50_mean": 40.10473382457464,
+        "FG_50_mean": 28.3222818490644,
+        "broad_mean": 35.00046122396173
+      },
+      "ContraSelect": {
+        "RS_50_mean": 41.0395665798982,
+        "BC_50_mean": 40.51139053453096,
+        "FG_50_mean": 27.22374310891204,
+        "broad_mean": 36.2582334077804
+      }
+    }
+  },
+  "part_b_surrogate_calibration": {
+    "al_trajectory": [
+      {
+        "gen": 1,
+        "n_seeds": 6,
+        "rho_de_mean": NaN,
+        "rho_de_sd": 0.0,
+        "mae_de_mean": NaN,
+        "mae_de_sd": 0.0
+      },
+      {
+        "gen": 2,
+        "n_seeds": 6,
+        "rho_de_mean": NaN,
+        "rho_de_sd": 0.0,
+        "mae_de_mean": NaN,
+        "mae_de_sd": 0.0
+      },
+      {
+        "gen": 3,
+        "n_seeds": 6,
+        "rho_de_mean": NaN,
+        "rho_de_sd": 0.0,
+        "mae_de_mean": NaN,
+        "mae_de_sd": 0.0
+      },
+      {
+        "gen": 4,
+        "n_seeds": 6,
+        "rho_de_mean": NaN,
+        "rho_de_sd": 0.0,
+        "mae_de_mean": NaN,
+        "mae_de_sd": 0.0
+      },
+      {
+        "gen": 5,
+        "n_seeds": 6,
+        "rho_de_mean": NaN,
+        "rho_de_sd": 0.0,
+        "mae_de_mean": NaN,
+        "mae_de_sd": 0.0
+      },
+      {
+        "gen": 6,
+        "n_seeds": 6,
+        "rho_de_mean": NaN,
+        "rho_de_sd": 0.0,
+        "mae_de_mean": NaN,
+        "mae_de_sd": 0.0
+      },
+      {
+        "gen": 7,
+        "n_seeds": 6,
+        "rho_de_mean": NaN,
+        "rho_de_sd": 0.0,
+        "mae_de_mean": NaN,
+        "mae_de_sd": 0.0
+      },
+      {
+        "gen": 8,
+        "n_seeds": 6,
+        "rho_de_mean": NaN,
+        "rho_de_sd": 0.0,
+        "mae_de_mean": NaN,
+        "mae_de_sd": 0.0
+      }
+    ],
+    "oof_rho": 0.4896055877381963,
+    "oof_mae": 0.38521329514654595,
+    "uncertainty_error_rho": 0.07735003649174824,
+    "uncertainty_error_p": 0.1913376018638204,
+    "overall_cov_1sigma": 0.24390243902439024,
+    "overall_cov_2sigma": 0.46689895470383275,
+    "calibration_bins": [
+      {
+        "bin": 1,
+        "n": 58,
+        "mean_pred_sigma": 0.056726459270784006,
+        "mean_abs_err": 0.3121136042720492,
+        "rmse": 0.4309155965711111,
+        "coverage_1sigma": 0.08620689655172414,
+        "coverage_2sigma": 0.25862068965517243
+      },
+      {
+        "bin": 2,
+        "n": 57,
+        "mean_pred_sigma": 0.09596843663392149,
+        "mean_abs_err": 0.41154817597811827,
+        "rmse": 0.5300769535100297,
+        "coverage_1sigma": 0.15789473684210525,
+        "coverage_2sigma": 0.2631578947368421
+      },
+      {
+        "bin": 3,
+        "n": 57,
+        "mean_pred_sigma": 0.13573960602602875,
+        "mean_abs_err": 0.40843166033953043,
+        "rmse": 0.5343524758234477,
+        "coverage_1sigma": 0.17543859649122806,
+        "coverage_2sigma": 0.42105263157894735
+      },
+      {
+        "bin": 4,
+        "n": 57,
+        "mean_pred_sigma": 0.19071428671614815,
+        "mean_abs_err": 0.4211223241731905,
+        "rmse": 0.5368575589713055,
+        "coverage_1sigma": 0.2982456140350877,
+        "coverage_2sigma": 0.5614035087719298
+      },
+      {
+        "bin": 5,
+        "n": 58,
+        "mean_pred_sigma": 0.3301655433077241,
+        "mean_abs_err": 0.37432419847072407,
+        "rmse": 0.49925508933366025,
+        "coverage_1sigma": 0.5,
+        "coverage_2sigma": 0.8275862068965517
+      }
+    ]
+  }
+}

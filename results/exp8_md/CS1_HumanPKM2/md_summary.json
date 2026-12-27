@@ -1,0 +1,64 @@
+{
+  "tag": "CS1_HumanPKM2",
+  "prod_ns": 9.68,
+  "n_frames": 484,
+  "protein_ca_rmsd_mean_A": 2.1565637588500977,
+  "protein_ca_rmsd_sd_A": 0.4092840552330017,
+  "ligand_rmsd_all_mean_A": 2.389939069747925,
+  "ligand_rmsd_eq_mean_A": 2.4256234169006348,
+  "ligand_rmsd_eq_sd_A": 0.3916332721710205,
+  "ligand_rmsd_max_A": 3.8216612339019775,
+  "contact_occupancy": {
+    "Leu74": {
+      "occupancy_pct": 0.0,
+      "occupancy_45_pct": 0.0,
+      "mean_min_dist_A": 22.777936935424805,
+      "sd_min_dist_A": 1.1380484104156494
+    },
+    "Thr50": {
+      "occupancy_pct": 0.0,
+      "occupancy_45_pct": 0.0,
+      "mean_min_dist_A": 26.864595413208008,
+      "sd_min_dist_A": 0.7296464443206787
+    },
+    "Ile51": {
+      "occupancy_pct": 0.0,
+      "occupancy_45_pct": 0.0,
+      "mean_min_dist_A": 25.372779846191406,
+      "sd_min_dist_A": 0.7255048155784607
+    },
+    "His78": {
+      "occupancy_pct": 0.0,
+      "occupancy_45_pct": 0.0,
+      "mean_min_dist_A": 27.990581512451172,
+      "sd_min_dist_A": 1.0233738422393799
+    },
+    "Ser362": {
+      "occupancy_pct": 0.0,
+      "occupancy_45_pct": 0.0,
+      "mean_min_dist_A": 24.54911231994629,
+      "sd_min_dist_A": 0.6475695371627808
+    },
+    "Ala366": {
+      "occupancy_pct": 0.0,
+      "occupancy_45_pct": 0.0,
+      "mean_min_dist_A": 28.42630958557129,
+      "sd_min_dist_A": 0.6967082023620605
+    },
+    "Ser269": {
+      "occupancy_pct": 0.0,
+      "occupancy_45_pct": 0.0,
+      "mean_min_dist_A": 17.58693504333496,
+      "sd_min_dist_A": 1.1084864139556885
+    }
+  },
+  "interaction_energy": {
+    "e_lj_mean_kcal": -34.40405805205918,
+    "e_lj_sd_kcal": 2.5364282955878124,
+    "e_coul_mean_kcal": -1.176995443086066,
+    "e_coul_sd_kcal": 15.403281358982305,
+    "e_total_mean_kcal": -35.58105349514525,
+    "e_total_sd_kcal": 15.300932412920147,
+    "n_eval_frames": 121
+  }
+}

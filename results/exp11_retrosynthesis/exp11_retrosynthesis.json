@@ -1,0 +1,163 @@
+{
+  "n_wetlab_unique_brics": 153,
+  "top10_wetlab_brics": [
+    [
+      "[*]c1c(C)c2cc3c([*])coc3cc2oc1=O",
+      119
+    ],
+    [
+      "[*]N[*]",
+      89
+    ],
+    [
+      "[*]C[*]",
+      77
+    ],
+    [
+      "[*]c1ccccc1",
+      74
+    ],
+    [
+      "[*]C(=O)C[*]",
+      66
+    ],
+    [
+      "[*]c1snc(Cl)c1Cl",
+      58
+    ],
+    [
+      "[*]c1ccc(F)cc1",
+      53
+    ],
+    [
+      "[*]c1nnc([*])o1",
+      43
+    ],
+    [
+      "[*]C1CC1",
+      31
+    ],
+    [
+      "[*]c1nn2c([*])nnc2s1",
+      31
+    ]
+  ],
+  "top6_retrosynthesis": [
+    {
+      "id": "CS-1",
+      "smiles": "N#Cc1cc(-c2csc(-c3nnc(Cl)o3)n2)c(Br)cc1Br",
+      "mw": 446.5,
+      "sa_score": null,
+      "n_brics_blocks": 3,
+      "n_wetlab_reused_blocks": 1,
+      "n_novel_blocks": 2,
+      "wetlab_block_reuse_pct": 33.3,
+      "brics_blocks": [
+        "[*]c1cc(C#N)c(Br)cc1Br",
+        "[*]c1csc([*])n1",
+        "[*]c1nnc(Cl)o1"
+      ],
+      "has_134_oxadiazole": true,
+      "has_thiazole": true,
+      "est_convergent_steps": 3,
+      "route_class": "Convergent Hydrazide-POCl3 Oxadiazole Cyclization + Late-Stage Coupling"
+    },
+    {
+      "id": "CS-2",
+      "smiles": "N#Cc1ccc(Br)c(-c2csc(-c3nnc(Cl)o3)n2)c1",
+      "mw": 367.6,
+      "sa_score": null,
+      "n_brics_blocks": 3,
+      "n_wetlab_reused_blocks": 1,
+      "n_novel_blocks": 2,
+      "wetlab_block_reuse_pct": 33.3,
+      "brics_blocks": [
+        "[*]c1cc(C#N)ccc1Br",
+        "[*]c1csc([*])n1",
+        "[*]c1nnc(Cl)o1"
+      ],
+      "has_134_oxadiazole": true,
+      "has_thiazole": true,
+      "est_convergent_steps": 3,
+      "route_class": "Convergent Hydrazide-POCl3 Oxadiazole Cyclization + Late-Stage Coupling"
+    },
+    {
+      "id": "CS-3",
+      "smiles": "Cc1ccc(Cl)cc1-c1csc(-c2nnc(C(Cl)(Cl)C#N)o2)n1",
+      "mw": 385.7,
+      "sa_score": null,
+      "n_brics_blocks": 4,
+      "n_wetlab_reused_blocks": 2,
+      "n_novel_blocks": 2,
+      "wetlab_block_reuse_pct": 50.0,
+      "brics_blocks": [
+        "[*]C(Cl)(Cl)C#N",
+        "[*]c1cc(Cl)ccc1C",
+        "[*]c1csc([*])n1",
+        "[*]c1nnc([*])o1"
+      ],
+      "has_134_oxadiazole": true,
+      "has_thiazole": true,
+      "est_convergent_steps": 3,
+      "route_class": "Convergent Hydrazide-POCl3 Oxadiazole Cyclization + Late-Stage Coupling"
+    },
+    {
+      "id": "CS-4",
+      "smiles": "Cc1cc(-c2csc(-c3nnc(Cl)o3)n2)cc(C#N)c1Cl",
+      "mw": 337.2,
+      "sa_score": null,
+      "n_brics_blocks": 3,
+      "n_wetlab_reused_blocks": 1,
+      "n_novel_blocks": 2,
+      "wetlab_block_reuse_pct": 33.3,
+      "brics_blocks": [
+        "[*]c1cc(C)c(Cl)c(C#N)c1",
+        "[*]c1csc([*])n1",
+        "[*]c1nnc(Cl)o1"
+      ],
+      "has_134_oxadiazole": true,
+      "has_thiazole": true,
+      "est_convergent_steps": 3,
+      "route_class": "Convergent Hydrazide-POCl3 Oxadiazole Cyclization + Late-Stage Coupling"
+    },
+    {
+      "id": "CS-5",
+      "smiles": "Cc1ccc(C#N)cc1-c1csc(-c2nnc(Cl)o2)n1",
+      "mw": 302.7,
+      "sa_score": null,
+      "n_brics_blocks": 3,
+      "n_wetlab_reused_blocks": 1,
+      "n_novel_blocks": 2,
+      "wetlab_block_reuse_pct": 33.3,
+      "brics_blocks": [
+        "[*]c1cc(C#N)ccc1C",
+        "[*]c1csc([*])n1",
+        "[*]c1nnc(Cl)o1"
+      ],
+      "has_134_oxadiazole": true,
+      "has_thiazole": true,
+      "est_convergent_steps": 3,
+      "route_class": "Convergent Hydrazide-POCl3 Oxadiazole Cyclization + Late-Stage Coupling"
+    },
+    {
+      "id": "CS-6",
+      "smiles": "Cc1ccc(C#N)cc1-c1csc(-c2nnc(C(Cl)(Cl)Cl)o2)n1",
+      "mw": 385.7,
+      "sa_score": null,
+      "n_brics_blocks": 4,
+      "n_wetlab_reused_blocks": 3,
+      "n_novel_blocks": 1,
+      "wetlab_block_reuse_pct": 75.0,
+      "brics_blocks": [
+        "[*]C(Cl)(Cl)Cl",
+        "[*]c1cc(C#N)ccc1C",
+        "[*]c1csc([*])n1",
+        "[*]c1nnc([*])o1"
+      ],
+      "has_134_oxadiazole": true,
+      "has_thiazole": true,
+      "est_convergent_steps": 3,
+      "route_class": "Convergent Hydrazide-POCl3 Oxadiazole Cyclization + Late-Stage Coupling"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "CS1_RsPK": {
+    "tag": "CS1_RsPK",
+    "prod_ns": 9.6,
+    "n_frames": 480,
+    "protein_ca_rmsd_mean_A": 1.8722409009933472,
+    "protein_ca_rmsd_sd_A": 0.31402215361595154,
+    "ligand_rmsd_all_mean_A": 1.1965774297714233,
+    "ligand_rmsd_eq_mean_A": 1.388715147972107,
+    "ligand_rmsd_eq_sd_A": 0.4457402527332306,
+    "ligand_rmsd_max_A": 2.618093967437744,
+    "contact_occupancy": {
+      "Met63": {
+        "occupancy_pct": 96.45833333333333,
+        "occupancy_45_pct": 99.79166666666667,
+        "mean_min_dist_A": 3.5733983516693115,
+        "sd_min_dist_A": 0.2035558670759201
+      },
+      "Thr39": {
+        "occupancy_pct": 17.083333333333332,
+        "occupancy_45_pct": 84.375,
+        "mean_min_dist_A": 4.249330520629883,
+        "sd_min_dist_A": 0.2544369399547577
+      },
+      "Ile40": {
+        "occupancy_pct": 100.0,
+        "occupancy_45_pct": 100.0,
+        "mean_min_dist_A": 3.213710069656372,
+        "sd_min_dist_A": 0.19667311012744904
+      },
+      "His67": {
+        "occupancy_pct": 65.0,
+        "occupancy_45_pct": 80.41666666666667,
+        "mean_min_dist_A": 4.061731815338135,
+        "sd_min_dist_A": 0.7187026143074036
+      },
+      "Ser346": {
+        "occupancy_pct": 99.79166666666667,
+        "occupancy_45_pct": 100.0,
+        "mean_min_dist_A": 3.12127423286438,
+        "sd_min_dist_A": 0.18058069050312042
+      },
+      "Ala350": {
+        "occupancy_pct": 77.08333333333334,
+        "occupancy_45_pct": 97.91666666666666,
+        "mean_min_dist_A": 3.812727212905884,
+        "sd_min_dist_A": 0.28538382053375244
+      },
+      "Val253": {
+        "occupancy_pct": 0.0,
+        "occupancy_45_pct": 0.0,
+        "mean_min_dist_A": 13.370574951171875,
+        "sd_min_dist_A": 0.9380761981010437
+      }
+    },
+    "interaction_energy": {
+      "e_lj_mean_kcal": -30.15255926433133,
+      "e_lj_sd_kcal": 2.4193606687726144,
+      "e_coul_mean_kcal": -1.5171540691821037,
+      "e_coul_sd_kcal": 15.101365266273477,
+      "e_total_mean_kcal": -31.669713333513428,
+      "e_total_sd_kcal": 15.410904473560615,
+      "n_eval_frames": 120
+    }
+  },
+  "CS1_HumanPKM2": {
+    "tag": "CS1_HumanPKM2",
+    "prod_ns": 9.68,
+    "n_frames": 484,
+    "protein_ca_rmsd_mean_A": 2.1565637588500977,
+    "protein_ca_rmsd_sd_A": 0.4092840552330017,
+    "ligand_rmsd_all_mean_A": 2.389939069747925,
+    "ligand_rmsd_eq_mean_A": 2.4256234169006348,
+    "ligand_rmsd_eq_sd_A": 0.3916332721710205,
+    "ligand_rmsd_max_A": 3.8216612339019775,
+    "contact_occupancy": {
+      "Leu74": {
+        "occupancy_pct": 0.0,
+        "occupancy_45_pct": 0.0,
+        "mean_min_dist_A": 22.777936935424805,
+        "sd_min_dist_A": 1.1380484104156494
+      },
+      "Thr50": {
+        "occupancy_pct": 0.0,
+        "occupancy_45_pct": 0.0,
+        "mean_min_dist_A": 26.864595413208008,
+        "sd_min_dist_A": 0.7296464443206787
+      },
+      "Ile51": {
+        "occupancy_pct": 0.0,
+        "occupancy_45_pct": 0.0,
+        "mean_min_dist_A": 25.372779846191406,
+        "sd_min_dist_A": 0.7255048155784607
+      },
+      "His78": {
+        "occupancy_pct": 0.0,
+        "occupancy_45_pct": 0.0,
+        "mean_min_dist_A": 27.990581512451172,
+        "sd_min_dist_A": 1.0233738422393799
+      },
+      "Ser362": {
+        "occupancy_pct": 0.0,
+        "occupancy_45_pct": 0.0,
+        "mean_min_dist_A": 24.54911231994629,
+        "sd_min_dist_A": 0.6475695371627808
+      },
+      "Ala366": {
+        "occupancy_pct": 0.0,
+        "occupancy_45_pct": 0.0,
+        "mean_min_dist_A": 28.42630958557129,
+        "sd_min_dist_A": 0.6967082023620605
+      },
+      "Ser269": {
+        "occupancy_pct": 0.0,
+        "occupancy_45_pct": 0.0,
+        "mean_min_dist_A": 17.58693504333496,
+        "sd_min_dist_A": 1.1084864139556885
+      }
+    },
+    "interaction_energy": {
+      "e_lj_mean_kcal": -34.40405805205918,
+      "e_lj_sd_kcal": 2.5364282955878124,
+      "e_coul_mean_kcal": -1.176995443086066,
+      "e_coul_sd_kcal": 15.403281358982305,
+      "e_total_mean_kcal": -35.58105349514525,
+      "e_total_sd_kcal": 15.300932412920147,
+      "n_eval_frames": 121
+    }
+  }
+}

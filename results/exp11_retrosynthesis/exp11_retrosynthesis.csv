@@ -1,0 +1,7 @@
+id,smiles,mw,sa_score,n_brics_blocks,n_wetlab_reused_blocks,n_novel_blocks,wetlab_block_reuse_pct,brics_blocks,has_134_oxadiazole,has_thiazole,est_convergent_steps,route_class
+CS-1,N#Cc1cc(-c2csc(-c3nnc(Cl)o3)n2)c(Br)cc1Br,446.5,,3,1,2,33.3,"['[*]c1cc(C#N)c(Br)cc1Br', '[*]c1csc([*])n1', '[*]c1nnc(Cl)o1']",True,True,3,Convergent Hydrazide-POCl3 Oxadiazole Cyclization + Late-Stage Coupling
+CS-2,N#Cc1ccc(Br)c(-c2csc(-c3nnc(Cl)o3)n2)c1,367.6,,3,1,2,33.3,"['[*]c1cc(C#N)ccc1Br', '[*]c1csc([*])n1', '[*]c1nnc(Cl)o1']",True,True,3,Convergent Hydrazide-POCl3 Oxadiazole Cyclization + Late-Stage Coupling
+CS-3,Cc1ccc(Cl)cc1-c1csc(-c2nnc(C(Cl)(Cl)C#N)o2)n1,385.7,,4,2,2,50.0,"['[*]C(Cl)(Cl)C#N', '[*]c1cc(Cl)ccc1C', '[*]c1csc([*])n1', '[*]c1nnc([*])o1']",True,True,3,Convergent Hydrazide-POCl3 Oxadiazole Cyclization + Late-Stage Coupling
+CS-4,Cc1cc(-c2csc(-c3nnc(Cl)o3)n2)cc(C#N)c1Cl,337.2,,3,1,2,33.3,"['[*]c1cc(C)c(Cl)c(C#N)c1', '[*]c1csc([*])n1', '[*]c1nnc(Cl)o1']",True,True,3,Convergent Hydrazide-POCl3 Oxadiazole Cyclization + Late-Stage Coupling
+CS-5,Cc1ccc(C#N)cc1-c1csc(-c2nnc(Cl)o2)n1,302.7,,3,1,2,33.3,"['[*]c1cc(C#N)ccc1C', '[*]c1csc([*])n1', '[*]c1nnc(Cl)o1']",True,True,3,Convergent Hydrazide-POCl3 Oxadiazole Cyclization + Late-Stage Coupling
+CS-6,Cc1ccc(C#N)cc1-c1csc(-c2nnc(C(Cl)(Cl)Cl)o2)n1,385.7,,4,3,1,75.0,"['[*]C(Cl)(Cl)Cl', '[*]c1cc(C#N)ccc1C', '[*]c1csc([*])n1', '[*]c1nnc([*])o1']",True,True,3,Convergent Hydrazide-POCl3 Oxadiazole Cyclization + Late-Stage Coupling
