@@ -42,13 +42,3 @@ python src/eval/exp8_openmm_gpu_md.py --gpu 0 --target rspk --ns 10.0
 python src/eval/exp10_multipathogen_and_calibration.py
 python src/eval/exp11_retrosynthesis_analysis.py
 ```
-
-## Authors & Contact
-
-- **Shengpeng Yu*** (`ysp@sdwu.edu.cn`, ORCID: 0000-0003-2288-5906) — School of Data and Computer Science, Shandong Women's University, Jinan, Shandong, China.
-- **Shuo Li** (ORCID: 0009-0007-8656-8324), **Wenjie Cai** (ORCID: 0009-0001-8475-9879), **Changyun Wen** (ORCID: 0009-0005-8396-7632) — Faculty of Computer Science and Technology, Qilu University of Technology (Shandong Academy of Sciences), Jinan, Shandong, China.
-- **Zhen Cui** (ORCID: 0009-0007-0447-4931) — School of Data and Computer Science, Shandong Women's University, Jinan, Shandong, China.
-
-## Acknowledgments
-
-This work is supported by the National Natural Science Foundation of China (No. 62502290), the Youth Science Foundation Project of Shandong Province (No. ZR2025QC652), and the Young Talent of Lifting Engineering for Science and Technology in Shandong, China (No. SDAST2026QTB048).
